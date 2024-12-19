@@ -27,3 +27,34 @@ Maitenant le ping fonctionne et on n'a plus des avertissement dans le dig
 
 ![image](https://github.com/user-attachments/assets/8e32fb80-97ba-4e23-9710-aa8003ab9e50)
 
+# Situation 2
+## Identification du probléme
+Le ping vers google.com depuis direction fonctionne.
+
+![image](https://github.com/user-attachments/assets/d80d2268-db09-4b8a-a217-96a9d5f470cf)
+
+Le ping vers woodytoys.lab ne fonctionne pas!
+
+![image](https://github.com/user-attachments/assets/e8d3a003-199c-44dd-bb42-59fbc2ee54fd)
+
+J'ai essayé de voir avec un dig woodytoys.lab 
+![image](https://github.com/user-attachments/assets/7ff6dc22-13f0-4c73-8f42-5ef46443478c)
+
+et j'ai aussi essayé un dig en direction du SOA et on a le "no servers could be reached".
+
+![image](https://github.com/user-attachments/assets/1615123e-9b69-4028-9c93-d7d3b12e1345)
+
+##Collecte des symptomes
+
+En utilisant wireshark sur la connexion entre le switch et le SOA et puis un dig vers le SOA, je trouve que le problem vient des ports qui sont pas accesible
+
+![image](https://github.com/user-attachments/assets/bf63e6c3-6414-4f7c-b062-4fc202dda29a)
+
+## Description de problème 
+
+J'ai verifié la config du SOA et le listen-on a que une adresse de localhost 127.0.0.1 donc le reseau 192.168.0.0 n'est pas précisé pour le SOA.Ca veut dire que les machines du reseaux ,comme le resolver,ne pouvaient pas faire des requetes. 
+
+![image](https://github.com/user-attachments/assets/cf76e14a-3f71-4b80-9b4f-c40d07a5497d)
+![image](https://github.com/user-attachments/assets/80cc6cff-2d69-4907-81a1-f0441718de5f)
+
+
