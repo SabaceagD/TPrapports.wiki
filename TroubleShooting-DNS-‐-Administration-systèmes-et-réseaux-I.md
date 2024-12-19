@@ -62,4 +62,20 @@ Je vais additionner 192.168.0.0/24 dans le Listen-on du SOA ce qui régle le pro
 
 ![image](https://github.com/user-attachments/assets/446c02fd-1b03-4fcd-ad3c-be640a92b39f)
 
+# Situation 3
+
+## Identification du problème
+
+J'ai utilisé la commande ping google.com qui fonctionne donc connexion ok, mais la commande ping woodytoys.lab non ok ,parce que il y a un problème "name or service not known".
+
+![image](https://github.com/user-attachments/assets/2121493b-3376-4f50-9fd3-9d4feda3a4ff)
+![image](https://github.com/user-attachments/assets/ea32593c-263a-4637-913a-b72bff859638)
+
+
+## Collecte des symptomes 
+
+Apres la commande dig @192.168.0.2 www.woodytoys.lab (vers le resolver) et un dig vers le SOA (dig @192.168.0.3 www.woodytoys.lab) j'observe que le nom domaine n'est pas trouvé à cause du resolver et que le SOA ne pose pas le problème.
+![image](https://github.com/user-attachments/assets/028d6053-376d-4729-8d0c-350e00f8ac4a)
+ 
+
 
