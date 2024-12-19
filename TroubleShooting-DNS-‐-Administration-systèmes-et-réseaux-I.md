@@ -75,7 +75,30 @@ J'ai utilisé la commande ping google.com qui fonctionne donc connexion ok, mais
 ## Collecte des symptomes 
 
 Apres la commande dig @192.168.0.2 www.woodytoys.lab (vers le resolver) et un dig vers le SOA (dig @192.168.0.3 www.woodytoys.lab) j'observe que le nom domaine n'est pas trouvé à cause du resolver et que le SOA ne pose pas le problème.
-![image](https://github.com/user-attachments/assets/028d6053-376d-4729-8d0c-350e00f8ac4a)
+
+![image](https://github.com/user-attachments/assets/64eead70-5c7e-4cac-865e-4431a9578b0a)
+
+![image](https://github.com/user-attachments/assets/30dcda1e-8ac1-4f26-99a2-3e509425b078)
+
+J'ai lancé une capture Wireshark sur direction et j'ai relancé le dig:
+![image](https://github.com/user-attachments/assets/6ae30c96-cf6a-4e68-84ab-4b98dd8c813b)
+"No such name" donc le nom de domaine n'as pas été trouvé qui est la cause du resolver.
+
+## Description de problème 
+
+Je vais verifier la configuration de resolver . Le problème est la zone de woodytoys.lab qui n'est pas precisé
+
+![image](https://github.com/user-attachments/assets/28286fe0-e424-4f54-b7fb-620fecdb80e0)
+
+## Proposition de solution 
+
+Intègrer la "zone "woodtoys.lab" IN {type forward;forwarders{192.168.0.3(la SOA);};forward only;}
+  
+![image](https://github.com/user-attachments/assets/bd1252e9-bba3-4837-a37e-cf5df272b01d)
+
+
+
+
  
 
 
