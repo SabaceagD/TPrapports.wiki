@@ -96,6 +96,10 @@ Intègrer la "zone "woodtoys.lab" IN {type forward;forwarders{192.168.0.3(la SOA
   
 ![image](https://github.com/user-attachments/assets/bd1252e9-bba3-4837-a37e-cf5df272b01d)
 
+Maintenant tout fonctionne comme il faut 
+
+![image](https://github.com/user-attachments/assets/e72b9537-6d2f-46b7-8e93-b9cfd6264c77)
+
 
 
 
