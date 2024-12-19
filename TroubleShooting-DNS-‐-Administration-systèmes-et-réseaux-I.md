@@ -55,6 +55,11 @@ En utilisant wireshark sur la connexion entre le switch et le SOA et puis un dig
 J'ai verifié la config du SOA et le listen-on a que une adresse de localhost 127.0.0.1 donc le reseau 192.168.0.0 n'est pas précisé pour le SOA.Ca veut dire que les machines du reseaux ,comme le resolver,ne pouvaient pas faire des requetes. 
 
 ![image](https://github.com/user-attachments/assets/cf76e14a-3f71-4b80-9b4f-c40d07a5497d)
-![image](https://github.com/user-attachments/assets/80cc6cff-2d69-4907-81a1-f0441718de5f)
+
+## Proposition de solution
+Je vais additionner 192.168.0.0/24 dans le Listen-on du SOA ce qui régle le problème
+![image](https://github.com/user-attachments/assets/6c328eee-7825-452d-8d0c-744652c22afe)
+
+![image](https://github.com/user-attachments/assets/446c02fd-1b03-4fcd-ad3c-be640a92b39f)
 
 
