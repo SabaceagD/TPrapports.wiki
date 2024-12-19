@@ -1,4 +1,7 @@
+# Nom: Sabaceag Denis
+  
 # Situation 1
+
 ## Identification du problème
 
 J'ai utilisé la commande ping google.com depuis l'ordinateur direction des clients pour voir si il a accéss à la connexion.
